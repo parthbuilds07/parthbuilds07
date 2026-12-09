@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hey, I'm Parth Paliwal! 👋
 
-<!--
-**parthbuilds07/parthbuilds07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 AIML Student at GGITS, Jabalpur
 
-Here are some ideas to get you started:
+I'm currently exploring the world of Artificial Intelligence and Machine Learning.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 About Me
+- 🌱 Learning Python and Machine Learning.
+- 🤖 Interested in AI, NLP and Deep Learning.
+- 💻 Building beginner-friendly projects.
+- 🎯 Aspiring AI/ML Developer.
+
+### 🛠️ Technologies
+- Python
+- Git & GitHub
+- Machine Learning
+- Natural Language Processing
+
+### 📌 My Projects
+- Sentiment Analysis – An NLP-based text classification project.
+
+### 🎯 Current Goal
+Learning, building and improving every day!
+
+Thanks for visiting my profile! ⭐
